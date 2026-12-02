@@ -1,0 +1,27 @@
+paths:
+  gold: dataset/processed/gold
+  results: dataset/processed/gold/benchmark_results
+  powerbi_results: dataset/powerbi/benchmark_results
+
+data:
+  test_days: 28
+  seasonal_period: 7
+
+models:
+  linear_regression:
+    feature_columns:
+      - Lag_1
+      - Lag_7
+      - Lag_14
+      - Lag_28
+      - Rolling_Mean_7
+      - Rolling_Mean_14
+      - Rolling_Mean_28
+      - DayOfWeek
+      - Month
+      - Quarter
+      - IsWeekend
+      - IsHoliday
+    max_iter: 100
+    reg_param: 0.0
+    elastic_net_param: 0.0

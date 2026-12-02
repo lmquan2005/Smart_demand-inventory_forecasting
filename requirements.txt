@@ -8,3 +8,4 @@ pytest
 lightgbm
 scikit-learn
 matplotlib
+streamlit
